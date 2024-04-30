@@ -1,3 +1,19 @@
+## Categorias
+
+| Categorias                  |
+| --------------------------- |
+| Autenticación de Usuarios   |
+| Gestión de Contenidos       |
+| Gestión de Temas            |
+| Gestión de Miembros         |
+| Gestión de Usuarios y Roles |
+| Configuración y Ajustes     |
+| Servicios de Integración    |
+| Análisis y Reportes         |
+| Exploración Administrativa  |
+
+## Funcionalidades
+
 | Categoria                   | Funcionalidad                                   |
 | --------------------------- | ----------------------------------------------- |
 |                             |                                                 |
