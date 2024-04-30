@@ -1,4 +1,4 @@
-# Proyecto Pruebas Automatizadas E2E
+# Pruebas Automatizadas E2E
 
 ## Conformación de Equipo
 
