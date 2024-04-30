@@ -1,5 +1,3 @@
-# Pruebas Automatizadas E2E
-
 ## Conformación de Equipo
 
 Apellidos | Nombres  | Emails Uniandes | Usuario GitHub 
