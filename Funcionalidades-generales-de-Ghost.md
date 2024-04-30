@@ -1,13 +1,45 @@
-ID    | NOMBRE              | Descripción               
---------- | ------------------- | ------------------------- 
-F1 | Subscribe Floting      |  Permite al usuario suscribirse al sistema mediante su nombre y su correo electrónico. 
-F2 | Sign in Header         |  Permite al usuario iniciar sesión mediante el email.  
-F3 | Save Account      |  Permite al usuario editar datos de su cuenta, específicamente su nombre y email. 
-F4 | Subscribe Footer       |  Permite al usuario suscribirse al sistema mediante un correo electrónico.   
-F5 | Create Account & Start Publishing       |  Permite crear una cuenta de administrador, donde podrá iniciar la publicación de contenido.  
-F6 | Login Administrator       |  Permite iniciar sesión con la cuenta del administrador.  
-F7 | Subscribe Home       |  Permite al usuario suscribirse al sistema mediante su nombre y un correo electrónico desde la página Home.  
-F8 | Profile Edit       |  Permite editar y actualizar los datos del perfil administrador, tales como correo, contraseña, banner y foto de perfil.  
-F9 | About Page      |  Es la pestaña que ofrece información adicional acerca del contenido de la aplicación.  
-F10 | Post Administrador        |  Permite publicar post, de forma inmediata o de manera programada.  
-F11 | Forgot Password         |  Permite recuperar la contraseña del administrador.  
+| Categoria                   | Funcionalidad                                   |
+| --------------------------- | ----------------------------------------------- |
+|                             |                                                 |
+| Autenticación de Usuarios   | Iniciar sesión                                  |
+| Autenticación de Usuarios   | Cerrar sesión                                   |
+| Autenticación de Usuarios   | Restablecimiento de contraseña                  |
+| Autenticación de Usuarios   | Registro de usuario                             |
+| Gestión de Contenidos       | Crear publicación                               |
+| Gestión de Contenidos       | Edición de publicación                          |
+| Gestión de Contenidos       | Eliminación de publicación                      |
+| Gestión de Contenidos       | Ver publicación                                 |
+| Gestión de Contenidos       | Programar publicación                           |
+| Gestión de Contenidos       | Crear borrador de publicación                   |
+| Gestión de Contenidos       | Edición de borrador de publicación              |
+| Gestión de Contenidos       | Eliminación de borrador de publicación          |
+| Gestión de Contenidos       | Ver borrador de publicación                     |
+| Gestión de Contenidos       | Crear página                                    |
+| Gestión de Contenidos       | Edición de página                               |
+| Gestión de Contenidos       | Eliminación de página                           |
+| Gestión de Contenidos       | Ver página                                      |
+| Gestión de Contenidos       | Crear etiqueta                                  |
+| Gestión de Contenidos       | Edición de etiqueta                             |
+| Gestión de Contenidos       | Eliminación de etiqueta                         |
+| Gestión de Contenidos       | Ver etiqueta                                    |
+| Gestión de Temas            | Cambio de temas                                 |
+| Gestión de Temas            | Personalización de temas                        |
+| Gestión de Miembros         | Añadir miembro                                  |
+| Gestión de Miembros         | Edición de miembro                              |
+| Gestión de Miembros         | Eliminación de miembro                          |
+| Gestión de Miembros         | Ver miembro                                     |
+| Gestión de Usuarios y Roles | Añadir nuevos usuarios                          |
+| Gestión de Usuarios y Roles | Edición de roles de usuario                     |
+| Gestión de Usuarios y Roles | Eliminación de usuarios                         |
+| Configuración y Ajustes     | Ajustes generales                               |
+| Configuración y Ajustes     | Ajustes del sitio                               |
+| Configuración y Ajustes     | Ajustes de membresía                            |
+| Configuración y Ajustes     | Ajustes de crecimiento                          |
+| Configuración y Ajustes     | Ajustes de correo electrónico                   |
+| Configuración y Ajustes     | Ajustes avanzados                               |
+| Servicios de Integración    | Integración con redes sociales                  |
+| Servicios de Integración    | Integración de boletines por correo electrónico |
+| Análisis y Reportes         | Visualización del panel de control              |
+| Análisis y Reportes         | Exploración básica del panel                    |
+| Exploración Administrativa  | Visualización del componente de exploración     |
+| Exploración Administrativa  | Redirecciones del componente de exploración     |
