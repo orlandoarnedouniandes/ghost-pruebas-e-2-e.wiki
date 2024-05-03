@@ -1,4 +1,6 @@
-## Escenario1
+|ID|Escenario|Descripción|
+|---|---|---|
+|F1E1|Crear Post| Como usuario administrador quiero ingresar a Ghost, crear un post y publicarlo para verlo publicado en mi sitio. |
 ## Escenario2
 ## Escenario3
 ## Escenario4
