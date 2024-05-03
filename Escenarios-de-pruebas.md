@@ -4,9 +4,7 @@
 |F1E2|Actualizar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, cambiar su contenido y ver el cambio publicado en mi sitio |
 |F1E3|Despublicar Post|  Como usuario administrador quiero ingresar a Ghost, buscar un post, despublicarlo y ver el cambio en el contenido del sitio
 |F1E4|Eliminar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, eliminarlo para actualizar el contenido del sitio sin el post. |
-## Escenario2
-## Escenario3
-## Escenario4
+
 ## Escenario5
 ## Escenario6
 ## Escenario7
