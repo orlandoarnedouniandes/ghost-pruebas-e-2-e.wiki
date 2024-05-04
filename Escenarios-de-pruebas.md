@@ -1,7 +1,7 @@
 |ID|Escenario|Descripción|Funcionalidades|Responsable|
 |---|---|---|---|---|
 |E1|El usuario editor quiere crear un nuevo post|  **Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso nuevos datos como título y contenido al post, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|F043,F001,F046,F005|Helvert|
-|E2|El usuario quiere publicar un nuevo post| Como usuario administrador quiero ingresar a Ghost, crear un post y publicarlo para verlo publicado en mi sitio||Helvert|
+|E2|El usuario editor quiere publicar un post que había creado previamente| **Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta el listado de post y busco un post en estado Draft, **Cuando** hago uso de la funcionalidad publicar, y voy al home del sitio **Entonces** el post debe quedar publicado y ser visible para cualquier usuario||Helvert|
 |E3|Actualizar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, cambiar su contenido y ver el cambio publicado en mi sitio||Helvert|
 |E4|Despublicar Post|  Como usuario administrador quiero ingresar a Ghost, buscar un post, despublicarlo y ver el cambio en el contenido del sitio||Helvert|
 |E5|Eliminar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, eliminarlo para actualizar el contenido del sitio sin el post. ||Helvert|
