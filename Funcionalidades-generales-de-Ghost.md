@@ -61,4 +61,5 @@
 |F042| Exploración Administrativa  | Redirecciones del componente de exploración     |
 |F043| Portal subscriptores        |Explorar navegación del home del portal          |
 |F044| Portal subscriptores        |Explorar navegación del home del editor          |
-|F046| Gestión de Contenidos       | Listar publicaciónes                              |
+|F045| Gestión de Contenidos       | Listar Etiquetas                            |
+|F046| Gestión de Contenidos       | Listar publicaciónes                            |
