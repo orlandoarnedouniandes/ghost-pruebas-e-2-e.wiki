@@ -17,7 +17,7 @@
 |E15|Profile Actualizar slug|||orlando|
 |E16|Profile Actualizar nombre|||orlando|
 |E17|general Actualizar titulo del sitio|||orlando|
-|E18|general Actualizar descripcion del sitio|||andres|
+|E18|El usuario actualiza la descripción del sitio|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta por las configuraciones hasta la sección General, **Cuando** ingreso, modifico la descripción del sitio y guardo **Entonces** navego al home de la página y debería estar cambiada la descripción|F001,F031,F043|andres|
 |E19|general- navigation add link|||orlando
 |E20|general- navigation delete link|||orlando|
 
