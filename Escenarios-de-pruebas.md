@@ -1,6 +1,6 @@
 |ID|Escenario|Descripción|
 |---|---|---|
-|E1|Crear Post| Como usuario administrador quiero ingresar a Ghost, crear un post y publicarlo para verlo publicado en mi sitio |
+|E1|El usuario quiere crear y publicar un nuevo post| Como usuario administrador quiero ingresar a Ghost, crear un post y publicarlo para verlo publicado en mi sitio |
 |E2|Actualizar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, cambiar su contenido y ver el cambio publicado en mi sitio |
 |E3|Despublicar Post|  Como usuario administrador quiero ingresar a Ghost, buscar un post, despublicarlo y ver el cambio en el contenido del sitio
 |E4|Eliminar Post| Como usuario administrador quiero ingresar a Ghost, buscar un post, eliminarlo para actualizar el contenido del sitio sin el post. |
