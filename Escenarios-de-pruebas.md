@@ -10,10 +10,10 @@
 |E8|El usuario actualiza una página|**Dado** que soy un usuario administrador e ingreso a la página de administradores y navego hasta el listado de paginas y busco la pagina que quiero actualizar, **Cuando** al ingesar actualizo la pagina, guardo y luego voy al home del listado de paginas, **Entonces** la pagina debe haber actualizado su información|F001,F002,F046,F006,F043|karen|
 |E9|El usuario despublica una página| **Dado** que soy un usuario administrador ingreso a la página de administradores y navego hasta el listado de paginas y busco la pagina que quiero despublicar, **Cuando** despublico la pagina y vuelvo al home del listado de paginas, **Entonces** la pagina debe estar en estado DRAFT|F001,F002,F006,F046,F043|karen|
 |E10|El usuario elimina una página| **Dado** que soy un usuario administrador ingreso a la página de administradores, navego hasta el listado de paginas, ingreso a la pagina que quiero eliminar, navego hasta settings y elimino la pagina, **Cuando** elimino la pagina y vuelvo al home del listado de paginas, **Entonces** la pagina no debe estar visible|F001,F002,F007,F046,F043|karen|
-|E11|Crear Tag|||andres|
-|E12|Usar tag en un post o en una pagina|||andres|
-|E13|Editar Tag|||andres|
-|E14|Eliminar tag|||andres|
+|E11|El usuario crea un tag|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de tags, **Cuando** ingreso nuevos tags indico nombre, color, slug y descripción, lo guardo y navego a la lista de tags, **Entonces** debería ver el tag en la lista|F001,F018,F045|andres|
+|E12|Usar tag en un post o en una pagina|**Dado**  **Cuando**  **Entonces** |F001,|andres|
+|E13|El usuario edita un tag|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la lista de tags, **Cuando** ingreso a un tag de la lista para editarlo, cambio el nombre del tag **Entonces** debería ver el tag en la lista con el nuevo nombre asignado|F001,F019,F045|andres|
+|E14|El usuario elimina un tag|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la lista de tags, **Cuando** ingreso a un tag de la lista para eliminarlo, doy clic en el boton el eliminar y confirmo su eliminación **Entonces** debería desaparecer el tag de la lista|F001,F020,F045|andres|
 |E15|Profile Actualizar slug|||orlando|
 |E16|Profile Actualizar nombre|||orlando|
 |E17|general Actualizar titulo del sitio|||orlando|
