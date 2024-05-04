@@ -15,7 +15,7 @@
 ## Funcionalidades
 
 |ID| Categoria                   | Funcionalidad                                   |
-|| --------------------------- | ----------------------------------------------- |
+|---| --------------------------- | ----------------------------------------------- |
 ||                             |                                                 |
 |F001| Autenticación de Usuarios   | Iniciar sesión                                  |
 |F002| Autenticación de Usuarios   | Cerrar sesión                                   |
