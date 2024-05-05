@@ -18,6 +18,6 @@
 |E16|Profile Actualizar nombre|**Dado** que soy un administrador del sistema e ingreso a la página de inicio de sesión, **cuando** inicio sesión, y navego hasta mi perfil para modificar el nombre completo, y guardo los cambios, **entonces** debería ver el nuevo nombre completo en el perfil actualizado|F001,F031|orlando|
 |E17|general Actualizar título del sitio|Dado que soy un administrador del sitio y accedo a la página de inicio de sesión de Ghost, luego de autenticarme, y navegar hasta la pestaña de "Configuración" y luego a la página de configuración y actualizo el título del sitio a entonces refresco la página, entonces el campo de titulo del sitio debería mostrar el titulo actualizado|F001,F031|orlando|
 |E18|El usuario actualiza la descripción del sitio|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta por las configuraciones hasta la sección General, **Cuando** ingreso, modifico la descripción del sitio y guardo **Entonces** navego al home de la página y debería estar cambiada la descripción|F001,F031,F043|andres|
-|E19|general- navigation add link|||orlando
+|E19|general- navigation add link|Dado que soy un administrador del sitio y accedo a la página de inicio de sesión de Ghost, luego de autenticarme, y navegar hasta la pestaña de "Configuración" y luego a la página de navegacion y adiciono un link secundario, luego de refrescar la pagina Debo poder ver el link adicionado y luego el link debe ser removido|F001,F031|orlando
 |E20|general- navigation delete link|||orlando|
 
