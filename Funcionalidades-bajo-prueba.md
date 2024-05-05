@@ -1,5 +1,5 @@
 |Código| Categoria                 | Funcionalidad                                   | Descripción|
-|------|---------------------------|---|
+|------|---------------------------|-------------------------------------------------|------------|
 |F001| Autenticación de Usuarios   | Iniciar sesión                                  | Permite el inicio de sesión a partir de un email y una contraseña.|
 |F002| Autenticación de Usuarios   | Cerrar sesión                                   | Permite cerrar sesión con el usuario administrador |
 |F005| Gestión de Contenidos       | Crear publicación                               | Permite al usuario administrar sus posts, Crear, Editar, Publicar, eliminar, entre otras funcionalidades
