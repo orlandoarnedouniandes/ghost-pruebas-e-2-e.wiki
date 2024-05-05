@@ -62,4 +62,5 @@
 |F043| Portal subscriptores        |Explorar navegación del home del portal          |
 |F044| Portal subscriptores        |Explorar navegación del home del editor          |
 |F045| Gestión de Contenidos       | Listar Etiquetas                            |
-|F046| Gestión de Contenidos       | Listar publicaciónes                            |
+|F046| Gestión de Contenidos       | Listar publicaciones                            |
+|F044| Portal subscriptores        |Ver contenido de un post       |
