@@ -12,5 +12,8 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ## [Pros y Contras de las herramientas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Pros-y-Contras-de-las-herramientas)
 ## [Funcionalidades generales de Ghost](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-generales-de-Ghost)
 
+## Releases
+## [Semana5](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/archive/refs/tags/v1.0.0.zip)
+
 
 
