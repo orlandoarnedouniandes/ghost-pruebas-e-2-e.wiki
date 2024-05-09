@@ -2,13 +2,10 @@
 
 | Pros  | Contras |
 | ----- | ------- |
-| Permite realizar pruebas de extremo debido que se puede simular el flujo de trabajo real de una aplicación, detectando errores y problemas de usabilidad | Tiene varias dependencias externas y su configuración es compleja debido a la gestión de dependencias |
-| Tiene soporte para múltiples plataformas, debido a es versátil, permitiendo pruebas en aplicaciones web, móviles y de escritorio.  | No es apto para desarrolladores inexpertos. Se requiere un buen tiempo para familiarizarse con todas sus funcionalidades y aprender a crear y ejecutar pruebas eficazmente, aun para desarrolladores expertos|
-| Ideal para probar escenarios complejos de interacción, sincronizando la ejecución de pruebas entre diferentes usuarios o dispositivos. | Tiene limitaciones en la detección de errores, ya que al operar en modalidad de caja negra, puede tener limitaciones en la detección de errores a nivel de código. |
-| Permite generar eventos aleatorios pero tambien especificar datos importantes para el paso a paso de las pruebas | Se pueden presentar posibles conflictos de dependencias y Errores de instalación los cuales pueden afectar la estabilidad y ejecución de las pruebas|
-| De forma nativa tiene implementado el patrón de Given-When-Then (Dado-Cuando-Entonces) | Solo permite correr de un archivo de pruebas, y toma el primer, lo cual hace que corran todas la pruebas al tiempo y no se tiene control sobre la ejecucion de las pruebas, haciendo que se consuma gran cantidad de recursos y tome más tiempo |
-| La documentación del análisis de las pruebas proporcionada por la herramienta es muy completo, proporciona gráficas y detalles que permite identificar con facilidad errores en el código | Debido al uso de referencias estaticas tales como nombres de elementos o contenido, si estas cambian puede afectar la pruebas debido a que dejan de funcionar.|
-|| Al ser una herramienta relativamente nueva y con una comunidad limitada, hace que no se encuentre tanta documentación a la hora de buscar errores|
+|Se pueden configurar parametros aceptables de diferencias, con el fin de reducir la identificación de falsas positivos en las pruebas de regresión visual. | De no configurarse adecuadamente tiene una gran sensibilidad a cambios de poca importancia, es decir muy minimos.  |
+|Las comparaciones entre los screenchops pueden darse entre imagenes de diferentes formatos y tamaños, esto debido a que permite generar imagenes de las diferencias identificadas para un mayor entendimiento de las diferencias encontradas.|La comparación para la regresión visual solo es posible realizarla entre dos capturas de pantalla, lo cual limita si se requiere una regresión visual más amplia. |
+|Permite identificar de forma rápida y precisa si han presentado cambios en en front de la apliacación bajo pruebas.| |
+
 
 
 ## Backstop JS
