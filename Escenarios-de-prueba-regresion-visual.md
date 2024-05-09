@@ -12,7 +12,7 @@
 |E16|Profile Actualizar nombre|**Dado** que soy un administrador del sistema e ingreso a la página de inicio de sesión, **cuando** inicio sesión, y navego hasta mi perfil para modificar el nombre completo, y guardo los cambios, **entonces** debería ver el nuevo nombre completo en el perfil actualizado|F001,F031|
 
 
-## Escenarios usando BackStop
+## Escenarios usando BackStop JS
 
 |ID|Escenario|Descripción|Funcionalidades|
 |---|---|---|---|
