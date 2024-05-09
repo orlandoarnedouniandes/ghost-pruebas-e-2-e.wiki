@@ -1,3 +1,4 @@
+## Funcionalidades Bajo Pruebas e2e
 |Código| Categoria                 | Funcionalidad                                   | Descripción|
 |------|---------------------------|-------------------------------------------------|------------|
 |F001| Autenticación de Usuarios   | Iniciar sesión                                  | Permite el inicio de sesión a partir de un email y una contraseña.|
