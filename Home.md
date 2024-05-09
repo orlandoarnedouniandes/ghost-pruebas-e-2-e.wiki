@@ -15,9 +15,9 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 
 ## Entrega Semana 6
 ### [Funcionalidades bajo prueba - Pruebas e2e](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-bajo-prueba)
-### [Funcionalidades bajo prueba - Regresión Visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-bajo-prueba)
+### [Funcionalidades bajo prueba - Regresión Visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-bajo-pruebas-de-regresion-visual)
 ### [Escenarios de pruebas e2e](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Escenarios-de-pruebas)
-### [10 Escenarios de prueba regresión visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Escenarios-de-prueba-regresion-visual)
+### [Escenarios de prueba regresión visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Escenarios-de-prueba-regresion-visual)
 ### [Pros y Contras de las herramientas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Pros-y-contras-ResembleJS-vs-BackstopJS)
 ### [Reporte de diferencias visuales](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-Incidencias)
 ### [Link Video](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Pros-y-Contras-de-las-herramientas)
