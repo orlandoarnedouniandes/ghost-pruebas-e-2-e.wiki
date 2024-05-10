@@ -17,7 +17,7 @@
 
 |ID|Escenario|Descripción|Funcionalidades|
 |---|---|---|---|
-|E4|El usuario editor quiere despublicar un post para que no esté más visible en el home del sitio| **Dado** que soy un usuario administrador ingreso a la página de administradores y navego hasta el listado de post y busco el post que quiero despublicar, **Cuando** despublico el post y vuelvo a la página home del sitio **Entonces** el post no debe estar visible|F001,F002,F006,F046,F043|
+|E1|El usuario editor quiere crear un nuevo post|  **Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso nuevos datos como título y contenido al post, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|F043,F001,F046,F005|
 
 
 
