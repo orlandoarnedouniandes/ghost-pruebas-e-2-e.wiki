@@ -24,5 +24,3 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Release 10 Escenarios - Regresión Visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/releases/tag/v1.0.0)
 ### [Release 40 Escenarios ajustados ](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/releases/tag/v1.0.0)
 ### [Funcionalidades generales de Ghost](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-generales-de-Ghost)
-
-https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Enlace-Video-Semana-6
