@@ -20,7 +20,6 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Escenarios de prueba regresión visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Escenarios-de-prueba-regresion-visual)
 ### [Pros y Contras de las herramientas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Pros-y-contras-ResembleJS-vs-BackstopJS)
 ### [Reporte de diferencias visuales](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-Incidencias)
+### [Ejecución de 40 Escenarios de pruebas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Ejecuci%C3%B3n-de-pruebas-en-Ghost-3.42-sin-cambios)
 ### [Link Video](https://youtu.be/K9dH1WsJ_C0)
-### [Release 10 Escenarios - Regresión Visual](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/releases/tag/v1.0.0)
-### [Release 40 Escenarios ajustados ](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/releases/tag/v1.0.0)
 ### [Funcionalidades generales de Ghost](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-generales-de-Ghost)
