@@ -23,3 +23,7 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Ejecución de 40 Escenarios de pruebas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Ejecuci%C3%B3n-de-pruebas-en-Ghost-3.42-sin-cambios)
 ### [Link Video](https://youtu.be/K9dH1WsJ_C0)
 ### [Funcionalidades generales de Ghost](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Funcionalidades-generales-de-Ghost)
+
+## Entrega Semana 7
+### [Descripción de estrategias usadas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Descripci%C3%B3n-de-estrategias-usadas)
+### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-incidencias-semana-7)
