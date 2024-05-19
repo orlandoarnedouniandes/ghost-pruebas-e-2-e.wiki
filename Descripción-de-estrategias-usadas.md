@@ -1,11 +1,12 @@
 ### Escenarios con Estrategia de Datos Aleatorios usandos Faker, usando la herramienta de pruebas Cypress 
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación aleatoria de datos en Faker. Se aclara que para los escenarios que se requería ingresar al aplicación haciendo el login correcto, se usaron datos apriori para usuario y contraseña.
 
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
-|001	|Autenticacion	|e37|	El editor quiere ingresar a su página de edición, intentando diligencias el correo con datos aleatorio y dejando la contraseña vacia.|	**Dado** que soy un usuario administrador del sitio e ingreso y voy hasta el login de la apliación, **Cuando** ingreso en el correo datos de tipo email aleatoriamente, y dejo la contraseña vacia, **Entonces** no deberia permitir el ingreso al sitio, y se mostrara un mensaje que informe acerca de que se encuentranc ampos vacios|
+|001	|Autenticacion	|e37|	El editor quiere ingresar a su página de edición, intentando diligencias el correo con datos aleatorio y dejando la contraseña vacia.|	**Dado** que soy un usuario administrador del sitio e ingreso y voy hasta el login de la apliación, **Cuando** ingreso en el correo datos de tipo email aleatoriamente, y dejo la contraseña vacía, **Entonces** no debería permitir el ingreso al sitio, y se mostrara un mensaje que informe acerca de que se encuentran ampos vacios|
 |002	|Post	|e44|	El editor quiere crear un nuevo post diligenciando los campos  (Titulo y Texto) aleatoriamente con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso los datos como título, y texto usando datos aleatorios, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
 |003	|Post	|e45|	El editor quiere crear un nuevo post diligenciando los campos "Titulo" usando 2001 caracteres y "Texto" aleatoriamente con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso en el campo título 2001 caracteres, y 200 caracteres en el texto usando datos aleatorios, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
-|004	|Post	|e46|	El usuario editor quiere actualizar los campos (Titulo y Texto) de una post que se creo enteriormente|	**Dado** que soy un usuario administrador e ingreso a la página de administradores y navego hasta el listado de post y busco el post que quiero editar, **Cuando** cambio el título del post usando datos aleatrorios, guardo y luego voy al home del sitio, **Entonces** el post debe haber cambiado su título|
+|004	|Post	|e46|	El usuario editor quiere actualizar los campos (Titulo y Texto) de una post que se creo anteriormente|	**Dado** que soy un usuario administrador e ingreso a la página de administradores y navego hasta el listado de post y busco el post que quiero editar, **Cuando** cambio el título del post usando datos aleatrorios, guardo y luego voy al home del sitio, **Entonces** el post debe haber cambiado su título|
 |005	|Post	|e47|El usuario editor quiere crear un post diligenciando los campos (Titulo y Texto) aleatoriamente| **Dado** que como soy usuario administrador requiero la creación de un nuevo post y navego hasta la creación nuevo post, **Cuando** al ingresar, diligencio los campos (Titulo y Texto) de un nueva post, al finalizar navego a lista de post, **Entonces** debería ver el post a en la lista de post en estado DRAFT|
 |006	|Post	|e54|	El editor quiere crear un nuevo post diligenciando los campos "Titulo" y "Texto" usando caracteres especiales aleatoriamente con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso en los campos títtulo y texto carcateres especiales usando datos aleatorios, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
 |007	|UserProfile	|e73|	El editor quiere actualizar en su perfil su nombre de Facebook usando datos aleatorios con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a mi perfil, **Cuando** introduzco datos aleatorios generados con faker en el campo perfil de facebook **Entonces** deberia permitir la actualización del campo|
@@ -21,7 +22,8 @@
 |017	|Profile	|e110|	El editor quiere actualizar el nombre en su perfil de usuario usando cadenas extralargas de texto de forma aleatoria con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a mi perfil, **Cuando** introduzco datos de caracteres extralargos para actualizar el nombre de usuario **Entonces** deberia permitir la actualizción del campo|
 
 
-### Sin generación de datos a Cypress a priori
+### Escenarios con Estrategia de Datos A priori sin usar herramienta de generación de datos; en la herramienta de pruebas Cypress 
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación de datos a priori.
 
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
@@ -34,7 +36,8 @@
 |024	|Settings	|e140|	El editor quiere actualizar en settings de la aplicación la descripción de la misma dejandolo vacio apriori|	**Dado** que soy un usuario administrador del sitio e ingreso a settings, **Cuando** no introduzco datos apriori en la descripción (vacio) **Entonces** deberia permitir la actualización del campo|
 
 
-### Faker a priori Cypress
+### Escenarios con Estrategia de Datos Apriori usando Faker, en la herramienta de pruebas Cypress 
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación a priori de datos en Faker.
 
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
@@ -43,8 +46,9 @@
 |027	|UserProfile	|e77|	El editor quiere actualizar en su perfil su Biografia usando datos apriori con Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a mi perfil, **Cuando** introduzco datos apriori generados con faker en el campo Biografia **Entonces** deberia permitir la actualización del campo|
 
 
+### Escenarios con Estrategia de Datos A priori usando Mockaroo, en la herramienta de pruebas Cypress 
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación A priori de datos en Mockaroo.
 
-### Mockaroo Cypress a priori
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |028	|Post	|e85|	El editor quiere crear un nuevo post diligenciando los campos  (Titulo y Texto) apriori con Mockaroo|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de post, **Cuando** ingreso los datos como título, y texto usando datos apriori, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
@@ -73,8 +77,9 @@
 |051	|Tag	|e137|	El usuario quiere crear un tag con los campos name, slug y descripción enerados a priori con Mockaroo y el color vacio|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de etiquetas, **Cuando** ingreso name, slug y descripción enerados a priori con Mockaroo y el color vacio, lo guardo y navego a la lista de etiquetas  **Entonces** debería ver la etiqueta creada en la lista.
 |052	|Tag	|e138|	El usuario quiere crear un tag con los campos color, slug y descripción enerados a priori con Mockaroo y el name vacio|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de etiquetas, **Cuando** ingreso color, slug y descripción enerados a priori con Mockaroo y el name vacio, lo guardo y navego a la lista de etiquetas  **Entonces** debería ver la etiqueta creada en la lista.
 
+### Escenarios con Estrategia de Datos (pseudo) Aleatorio Dinamico usando Mockaroo, en la herramienta de pruebas Cypress 
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación (pseudo) Aleatorio Dinamica de datos en Mockaroo. Se aclara que para los escenarios que se requería ingresar al aplicación haciendo el login correcto, se usaron datos apriori para usuario y contraseña.
 
-### Mockaroo aleatoria dinamica cypress
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |053	|Tag	|e90|	El usuario quiere crear un tag con los campos (name, color, slug, descripción) generados de forma aleatoria dinámico con mockaroo|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de etiquetas, **Cuando** ingreso los datos de forma aleatoria dinámico con Mockaroo de una nueva etiqueta indico nombre, color, slug y descripción, lo guardo y navego a la lista de etiquetas  **Entonces** debería ver el etiquetar en la lista.|
@@ -96,7 +101,9 @@
 |069	|Settings	|e119|	El editor quiere agregar en settings de la aplicación el link de la misma, generando cadenas largas de forma aleatoria dinámico con mockaroo|	**Dado** que soy un usuario administrador del sitio e ingreso a settings, **Cuando** introduzco datos generados naughty de forma aleatoria dinámico con mockaroo en la Descripción **Entonces** deberia permitir la actualización del campo|
 
 
-### Faker aleatorio dinamico cypress
+### Escenarios con Estrategia de Datos (pseudo) Aleatorio Dinámico usando Faker, en la herramienta de pruebas Cypress.
+Acá se describen los escenarios cuyas pruebas se trabajaron en Cypress, pero con la estrategia de generación (pseudo) Aleatorio Dinámico en Faker. Se aclara que para los escenarios que se requería ingresar al aplicación haciendo el login correcto, se usaron datos a priori para usuario y contraseña
+
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |070	|Autenticacion	|e36|	El editor quiere ingresar a su página de edición, intentando diligenciar con datos aleatorios dinamicos generados por faker el correo y la contraseña vacia|	**Dado** que soy un usuario administrador del sitio e ingreso y voy hasta el login de la aplicación, **Cuando** ingrese en el correo datos generados de forma aleatoria dinamica con  faker  y la contraseña vacia, **Entonces** no deberia permitir el ingreso al sitio, y se mostrara un mensaje que informe acerca de que se encuentran campos vacios|
@@ -105,7 +112,10 @@
 |073	|UserProfile	|e75|	El editor quiere actualizar en su perfil su nombre de Twitter usando con datos aleatorios dinamicos generados por Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a mi perfil, **Cuando** introduzco con datos aleatorios dinamicos generados por Faker en el campo perfil de Twitter **Entonces** deberia permitir la actualización del campo|
 |074	|UserProfile	|e78|	El editor quiere actualizar en su perfil la Biografia usando con datos aleatorios dinamicos generados por Faker.|	**Dado** que soy un usuario administrador del sitio e ingreso a mi perfil, **Cuando** introduzco con datos aleatorios dinamicos generados por Faker en el campo Biografia **Entonces** deberia permitir la actualización del campo|
 
-### Faker aleatorio kraken
+
+### Escenarios con Estrategia de Datos Aleatorios usando Faker, en la herramienta de pruebas Kraken
+Acá se describen los escenarios cuyas pruebas se trabajaron en Kraken, pero con la estrategia de generación Aleatoria de datos en Faker. Se aclara que para los escenarios que se requería ingresar al aplicación haciendo el login correcto, se usaron datos a priori para usuario y contraseña
+
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |075	|Post	|e21|	El editor quiere crear una post diligenciando los campos "Titulo" y "Texto" usando datos aleatorios con Faker en Kraken|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de post, **Cuando** introduzco en los campos títtulo y texto datos aleatorios usando faker en Kraken , lo guardo y navego a la lista de post, **Entonces** debería ver el post en la lista de post en estado DRAFT|
@@ -126,7 +136,9 @@
 |090	|Members	|e125|	El editor quiere editar un miembro diligenciando los campos de name, email, label y note usando datos aleatorios con Faker en Kraken |	**Dado** que soy un usuario administrador del sitio e ingreso a la opción de actualizar miembros **Cuando** introduzco información en el campo name, email, label y note usando datos aleatorios con Faker en Kraken **Entonces** deberia permitir la creación del miembro.
 
 
-### Faker kraken apriori
+### Escenarios con Estrategia de Datos A priori usando Faker, en la herramienta de pruebas Kraken
+Acá se describen los escenarios cuyas pruebas se trabajaron en Kraken, pero con la estrategia de generación A priori de datos en Faker.
+
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |091	|Post	|e24|	El editor quiere crear un nuevo post diligenciando los campos (Titulo y Texto) en blanco apriori con Faker en Kraken|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de post, **Cuando** dejo vacios los datos como título, y texto usando generación apriori en faker con kraken, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
@@ -148,7 +160,9 @@
 |107	|Members	|e124|	El editor quiere actualizar un miembro ya creado diligenciando los campos de name, email, label y note usando datos apriori con Faker en Kraken |	**Dado** que soy un usuario administrador del sitio e ingreso a la opción de actualizar miembros **Cuando** introduzco información en el campo name, email, label y note usando datos apriori con Faker en Kraken **Entonces** deberia permitir la actualización del miembro.
 
 
-### Faker kraken aleatorio dinamico
+### Escenarios con Estrategia de Datos (pseudo) Aleatorio Dinámico usando Faker, en la herramienta de pruebas Kraken
+Acá se describen los escenarios cuyas pruebas se trabajaron en Kraken, pero con la estrategia de generación (pseudo) Aleatorio Dinámico de datos en Faker. Se aclara que para los escenarios que se requería ingresar al aplicación haciendo el login correcto, se usaron datos apriori para usuario y contraseña.
+
 |No.|Funcionalidad|ID Escenario|Escenario|Descripción escenario|
 |---|-------------|------------|---------|----------------------|
 |108	|Post	|e22|	El editor quiere actualizar un post diligenciando los campos "Titulo" usando datos aleatorios dinamicos con Faker en kraken y " y "Texto" en blanco.|	**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de post, **Cuando** introduzco en el campo título datos aleatorios dinamicos usando Faker en Kraken y el Texto lo dejo vacio, lo guardo y navego a la lista de post, **Entonces** debería ver el post en la lista de post en estado DRAFT|
