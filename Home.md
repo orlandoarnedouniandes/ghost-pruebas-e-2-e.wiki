@@ -27,3 +27,4 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ## Entrega Semana 7
 ### [Descripción de estrategias usadas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Descripci%C3%B3n-de-estrategias-usadas)
 ### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-incidencias-semana-7)
+### [Implementación generación automática de datos en Kraken](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Implementaci%C3%B3n-generaci%C3%B3n-datos-kraken)
