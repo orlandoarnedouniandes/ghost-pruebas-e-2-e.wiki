@@ -29,3 +29,10 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-incidencias-semana-7)
 ### [Implementación generación automática de datos en Kraken](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Implementaci%C3%B3n-generaci%C3%B3n-datos-kraken)
 ### [Implementación generación automática de datos en Cypress](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Implementacionpoolscypress)
+
+## Entrega Semana 8
+### Estrategia de pruebas 
+### Inventario de pruebas manuales
+### Video
+### Reporte de incidencias 
+### Retrospectiva
