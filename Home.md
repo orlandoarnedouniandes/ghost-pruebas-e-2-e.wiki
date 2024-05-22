@@ -35,4 +35,4 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Inventario de pruebas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Inventario-de-pruebas)
 ### Video
 ### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-Incidencias-semana-8) 
-### Retrospectiva
+### [Retrospectiva](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Retrospectiva-semana-8)
