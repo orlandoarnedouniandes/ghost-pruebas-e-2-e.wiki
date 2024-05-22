@@ -34,5 +34,5 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### Estrategia de pruebas 
 ### [Inventario de pruebas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Inventario-de-pruebas)
 ### Video
-### Reporte de incidencias 
+### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-Incidencias-semana-8) 
 ### Retrospectiva
