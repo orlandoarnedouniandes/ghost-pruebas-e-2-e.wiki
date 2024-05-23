@@ -64,4 +64,4 @@
 |F045| Gestión de Contenidos       | Listar Etiquetas                            |
 |F046| Gestión de Contenidos       | Listar publicaciones                            |
 |F044| Portal subscriptores        |Ver contenido de un post       |
-|F045| Gestión de Contenidos        |Ver sitio      |
+|F048| Gestión de Contenidos        |Ver sitio      |
