@@ -1,6 +1,6 @@
-### Informe de incidencias semana 8
+## Informe de incidencias semana 8
 
-## Incidencias identificadas con Pruebas Exploratorias Manuales
+### Incidencias identificadas con Pruebas Exploratorias Manuales
 
 No. |ID Escenario |Funcionalidad|Descripción del Escenario| Issue
 ----|-------------|-------------|-------------------------|------
