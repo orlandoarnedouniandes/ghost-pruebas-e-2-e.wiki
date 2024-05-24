@@ -1,15 +1,40 @@
-## Informe de incidencias semana 7
-|Issue|Id Escenario|Descripción del Escenario| 
-|-----|----------------------|-------------------------|
-|[Issue_01](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/45)|E30|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de pagina, **Cuando** dejo vacios los datos como título, y texto usando generación apriori en faker con kraken, lo guardo y navego a la lista de paginas, **Entonces** no deberia permitir la creación de una pagina con el contenido vacio|
-|[Issue_02](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/46)|E37|**Dado** que soy un usuario administrador del sitio e ingreso y voy hasta el login de la apliación, **Cuando** ingreso en el correo datos de tipo email aleatoriamente, y dejo la contraseña vacia, **Entonces** no deberia permitir el ingreso al sitio, y se mostrara un mensaje que informe acerca de que se encuentran campos vacios|
-|[Issue_03](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/40)|E45|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso en el campo título 2001 caracteres, y 200 caracteres en el texto usando datos aleatorios, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
-|[Issue_04](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/47)|E44|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso los datos como título, y texto usando datos aleatorios, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|
-|[Issue_05](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/41)|E46|**Dado** que soy un usuario administrador e ingreso a la página de administradores y navego hasta el listado de post y busco el post que quiero editar, **Cuando** cambio el título del post usando datos aleatorios, guardo y luego voy al home del sitio, **Entonces** el post debe haber cambiado su título|
-|[Issue_06](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/44)|E81|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la pagina que deseo actualizar , **Cuando** introduzco en los campos títtulo datos aleatorios y en texto vacio apriori , lo guardo y navego a la lista de paginas, **Entonces** no deberia permitir la actualización de una pagina con el contenido vacio|
-|[Issue_07](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/43)|E82|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la pagina que deseo actualizar, **Cuando** actualizo el titulo dejandolo en blanco a apriori, y diligencia con datos aleatorios en faker el texto , lo guardo y navego a la lista de paginas, **Entonces** no deberia permitir la creación de una pagina con el Titulo vacio|
-|[Issue_08](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/42)|E83|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la pagina que deseo actualizar, **Cuando** actualizo los campos título y texto dejandolos vacios  apriori, y navego a la lista de paginas, **Entonces** no deberia permitir la actualización de una pagina vacia|
-|[Issue_09](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/48)|E95|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la actualización de etiquetas, **Cuando** actualizo los datos forma aleatoria dinámico con Mockaroo de etiqueta indico nombre, color, slug y descripción, lo guardo y navego a la lista de etiquetas  **Entonces** debería ver el etiquetar en la list
-|[Issue_10](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/49)|E96|**Dado** que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de post, **Cuando** ingreso información Naughty  en los campos título, y texto usando datos apriori en mockaroo, **Entonces** debería ver el post en la lista de post en estado DRAFT|
-|[Issue_11](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/50)|E119|**Dado** que soy un usuario administrador del sitio e ingreso a settings, **Cuando** introduzco datos generados naughty de forma aleatoria dinámico con mockaroo en la Descripción **Entonces** deberia permitir la actualización del campo|
+### Informe de incidencias semana 8
 
+## Incidencias identificadas con Pruebas Exploratorias Manuales
+
+No. |ID Escenario |Funcionalidad|Descripción del Escenario| Issue
+----|-------------|-------------|-------------------------|------
+1|	EP1-F048|	F048|	Intentar previsualizar el sitio que se esta creando en el portal administrativo|	[ISSUE-001](ISSUE-001)
+2|	EP1-F017|	F017|	Intentar previsualizar páginas que se están creando en el portal administrativo|	ISSUE-002
+3|	EP1-F008|	F008|	Intentar previsualizar publicaciones que se están creando en el portal administrativo|	ISSUE-003
+4|	EP1-F045|	F045|	Intentar ver listado de etiquetas creadas en el portal administrativo|  ISSUE-004
+5|	EP1-F046|	F046|	Intentar ver listado de publicaciones creadas en el portal administrativo|	ISSUE-005
+6|	EP1-F039|	F039|	Validar contraste de colores en Dashboard usando tema día (Accesibilidad)|	ISSUE-006
+7|	EP2-F039|	F039|	Validar contraste de colores en Dashboard usando tema noche(Accesibilidad)|	ISSUE-007
+8|	EP2-F046|	F046|	Validar contraste de colores en Listar Post usando tema día (Accesibilidad)|	ISSUE-008
+9|	EP3-F046|	F046|	Validar contraste de colores en Listar Post usando tema noche (Accesibilidad)|	ISSUE-009
+10|	EP1-F005|	F005|	Validar contraste de colores en Crear Post usando tema día (Accesibilidad)|	ISSUE-010
+11|	EP2-F005|	F005|	Validar contraste de colores en Crear Post usando tema noche (Accesibilidad)|	ISSUE-011
+12|	EP2-F017|	F017|	Validar contraste de colores en Listar Page usando tema día (Accesibilidad)|	ISSUE-012
+13|	EP3-F017|	F017|	Validar contraste de colores en Listar Page usando tema noche (Accesibilidad)|	ISSUE-013
+14|	EP1-F014|	F014|	Validar contraste de colores en Crear Page usando tema día (Accesibilidad)|	ISSUE-014
+15|	EP2-F014|	F014|	Validar contraste de colores en Crear Page usando tema noche (Accesibilidad)|	ISSUE-015
+16|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-016 
+17|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-017  
+18|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-018
+19|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-019
+20|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-027
+21|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-028
+22|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-029
+23|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-030
+24|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-031
+25|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-032
+26|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-033
+27|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-034
+28|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-035
+29|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-036
+30|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-037
+31|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-038
+32|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-039
+
+## Incidencias identificadas con Pruebas e2e
