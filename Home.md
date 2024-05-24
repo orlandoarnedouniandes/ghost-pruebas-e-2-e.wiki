@@ -32,7 +32,7 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 
 ## Entrega Semana 8
 ### Estrategia de pruebas 
-### [Inventario de pruebas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Inventario-de-pruebas)
+### [Inventario de pruebas semana 1](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Inventario-de-pruebas-semana-1)
 ### Video
 ### [Reporte de incidencias](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Reporte-de-Incidencias-semana-8) 
 ### [Retrospectiva](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Retrospectiva-semana-8)
