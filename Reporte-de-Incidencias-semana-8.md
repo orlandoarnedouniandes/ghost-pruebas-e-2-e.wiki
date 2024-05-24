@@ -4,8 +4,8 @@
 
 No. |ID Escenario |Funcionalidad|Descripción del Escenario| Issue
 ----|-------------|-------------|-------------------------|------
-1|	EP1-F048|	F048|	Intentar previsualizar el sitio que se esta creando en el portal administrativo|	[ISSUE-001](ISSUE-001)
-2|	EP1-F017|	F017|	Intentar previsualizar páginas que se están creando en el portal administrativo|	ISSUE-002
+1|	EP1-F048|	F048|	Intentar previsualizar el sitio que se esta creando en el portal administrativo|	[ISSUE-001](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/59)
+2|	EP1-F017|	F017|	Intentar previsualizar páginas que se están creando en el portal administrativo|	[ISSUE-002](
 3|	EP1-F008|	F008|	Intentar previsualizar publicaciones que se están creando en el portal administrativo|	ISSUE-003
 4|	EP1-F045|	F045|	Intentar ver listado de etiquetas creadas en el portal administrativo|  ISSUE-004
 5|	EP1-F046|	F046|	Intentar ver listado de publicaciones creadas en el portal administrativo|	ISSUE-005
