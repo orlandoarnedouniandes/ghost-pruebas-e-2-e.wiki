@@ -1,17 +1,16 @@
-## Inventario de pruebas Exploratorias
-Aca se describe las pruebas exploratorias realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202 
+## Inventario de pruebas Exploratorias Manuales
+* Se realizaron pruebas exploratorias manuales en funcionalidades que no se habian explorado con este tipo de prueba hasta el momento.
+* Se realizarpn pruebas exploratorias manuales, a traves de identificación visual y validacicón de contrastes de colores usando https://contrastchecker.com/, realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202.
+* Se realizaron pruebas exploratorias manuales, a traves del plugin AXE en su navegador, realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202.
 
-ID Escenario |Escenario|
--------------|---------|
-PE-001       |Verificación de contrastes en los colores usados en tema día |
-PE-002       |Verificación de contrastes en los colores usados en tema noche |
+[inventario-pruebas-exploratorias semana8](https://uniandes-my.sharepoint.com/:x:/g/personal/w_piarpuzan_uniandes_edu_co/EXIl_OX_gElClCvz9871htQBOD3ECo6tLG8zhPzBpWsRIQ?e=xzyvtX)
 
 
-## Inventario de pruebas manuales
+***
 
 ## Inventario de pruebas e2e
 
-## Escenarios Ajustados Usando Kraken y Cypres
+### Escenarios Ajustados Usando Kraken y Cypres
 Acá se describe los escenarios de pruebas realizados usando el API de automatización Cypress y generación de datos a priori, con el fin de validar el comportamiento de Ghost sobre una pantalla mobile; específicamente "IPhone".
 |ID|Escenario|Descripción|Funcionalidades|Contexto de la prueba|
 |---|---|---|---|---|
@@ -36,8 +35,6 @@ Acá se describe los escenarios de pruebas realizados usando el API de automatiz
 |EM19|general- navigation add link|**Dado** que soy un usuario de teléfono IPhone y que soy un administrador del sitio y accedo a la página de inicio de sesión de Ghost, luego de autenticarme, y navegar hasta la pestaña de "Configuración" y luego a la página de navegacion **Cuando** adiciono un link secundario, luego de refrescar la pagina **entonces** debo poder ver el link adicionado|F001,F031|iphone-se2 modelo 2020 width (375) height(667)|
 |EM20|general- navigation delete link|**Dado** que soy un usuario de teléfono IPhone y que soy un administrador del sitio y accedo a la página de inicio de sesión de Ghost, luego de autenticarme, y navegar hasta la pestaña de "Configuración" y luego a la página de navegacion **cuando** remuevo el link debe **entonces** el link ya no debe ser visible en el home|F001,F031|iphone-se2 modelo 2020 width (375) height(667)|
 
-
-
+***
 ## Inventario de pruebas VTR
 
-## Inventario de pruebas con generación de datos
