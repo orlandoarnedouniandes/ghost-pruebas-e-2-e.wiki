@@ -12,6 +12,7 @@
 
 ### Escenarios Ajustados Usando Kraken y Cypres
 Acá se describe los escenarios de pruebas realizados usando el API de automatización Cypress y generación de datos a priori, con el fin de validar el comportamiento de Ghost sobre una pantalla mobile; específicamente "IPhone".
+
 |ID|Escenario|Descripción|Funcionalidades|Contexto de la prueba|
 |---|---|---|---|---|
 |EM1|El usuario editor quiere crear un nuevo post|  **Dado** que soy un usuario de teléfono IPhone y que soy un usuario administrador del sitio e ingreso a la página de administradores y navego hasta la creación de posts, **Cuando** ingreso nuevos datos como título y contenido al post, lo guardo y navego a la lista de posts, **Entonces** debería ver el post en la lista de post en estado DRAFT|F043,F001,F046,F005|iphone-se2 modelo 2020 width (375) height(667)|
