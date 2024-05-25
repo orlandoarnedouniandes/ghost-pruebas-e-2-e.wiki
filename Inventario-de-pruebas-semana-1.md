@@ -38,6 +38,7 @@ Acá se describe los escenarios de pruebas realizados usando el API de automatiz
 
 ***
 ## Inventario de pruebas VTR
+Usando una estrategia de pruebas de regresion visual se realizó un analisis del comportamiento de Ghost en dos browser diferente, notando diferencias en la carga desde un browser y otro. En este caso para la misma versión se esta comparando EDGE vs CHROME. EL resultado de la ejecución de estas pruebas esta aca: [ghost514 Carga chrome vs edge comparación](https://helverinio.github.io/comparacionedgechrome/Resemble_Comparacion_2024-05-23_results/)
 |ID|Escenario|Descripción|Funcionalidades|
 |---|---|---|---|
 |E4|El usuario editor quiere despublicar un post para que no esté más visible en el home del sitio| **Dado** que soy un usuario administrador ingreso a la página de administradores y navego hasta el listado de post y busco el post que quiero despublicar, **Cuando** despublico el post y vuelvo a la página home del sitio **Entonces** el post no debe estar visible|F001,F002,F006,F046,F043|
