@@ -1,6 +1,6 @@
 ## Inventario de pruebas Exploratorias Manuales
 * Se realizaron pruebas exploratorias manuales en funcionalidades que no se habian explorado con este tipo de prueba hasta el momento.
-* Se realizarpn pruebas exploratorias manuales, a traves de identificación visual y validacicón de contrastes de colores usando https://contrastchecker.com/, realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202.
+* Se realizarpn pruebas exploratorias manuales, a traves de identificación visual y validación de contrastes de colores usando https://contrastchecker.com/, realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202.
 * Se realizaron pruebas exploratorias manuales, a traves del plugin AXE en su navegador, realizadas con enfoque de accesibilidad con el fin de identificar issues relacionadas a fallas descritas en la pauta Web Content Accessibility Guidelines (WCAG) 2.1 [W3C Recommendation](https://www.w3.org/standards/types#REC) 21 September 202.
 
 [inventario-pruebas-exploratorias semana8](https://uniandes-my.sharepoint.com/:x:/g/personal/w_piarpuzan_uniandes_edu_co/EXIl_OX_gElClCvz9871htQBOD3ECo6tLG8zhPzBpWsRIQ?e=xzyvtX)
@@ -10,7 +10,7 @@
 
 ## Inventario de pruebas e2e
 
-### Escenarios Ajustados Usando Kraken y Cypres
+### Escenarios Ajustados Usando Cypres sobre plataformas moviles
 Acá se describe los escenarios de pruebas realizados usando el API de automatización Cypress y generación de datos a priori, con el fin de validar el comportamiento de Ghost sobre una pantalla mobile; específicamente "IPhone".
 
 |ID|Escenario|Descripción|Funcionalidades|Contexto de la prueba|
