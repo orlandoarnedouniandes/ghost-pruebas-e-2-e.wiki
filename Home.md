@@ -31,7 +31,6 @@ Wiesner | Helvert | h.wiesner@uniandes.edu.co  | helverinio |
 ### [Implementación generación automática de datos en Cypress](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Implementacionpoolscypress)
 
 ## Entrega Semana 8
-### Estrategia de pruebas 
 ### [Inventario de pruebas semana 1](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Inventario-de-pruebas-semana-1)
 ### [Video](https://youtu.be/UYmwYIT9uJ4)
 ### [Pros y contras herramientas](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/wiki/Pros-y-contras-herramientas-usadas-en-la-semana-8) 
