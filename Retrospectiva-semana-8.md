@@ -7,11 +7,9 @@
 ## Respuestas Karen Tarazona
 
 Matriz DAKI
-|**Qué debo dejar de hacer? (DROP)** | **¿Por qué quiero dejar de hacerlo?** |**¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?**
-|-- | -- | -- |
 |Llegar a las clases sin la información de la semana leida   | Porque si leo la documentación de la semana con anticipación a la clase voy a estar mejor preparada para las actividades en equipo, asi mismo tendre más dudas para resolver en clase  | Antes de cada clase leer y profundizar el material de la semana   |
 |**¿Qué debo empezar hacer? (ADD)**| **¿Por qué debo empezar hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?**
-|Capacitarme más en el FrameWork Angular y pruebas de integración | Porque permite tener más conocimientos y aportar más al trabajo en equipo | Capacitarme más leyendo y profundizando con más detalle la documentación disponible de Angular.
+|Capacitarme mas en lenguaje Java | Porque permite tener más conocimientos y tener mas rapidez para aportar más al trabajo en equipo en cuanto a desarrollo de pruebas automatizadas | Capacitarme más leyendo y profundizando con más detalle la documentación disponible Java.
 |**¿Qué debo seguir haciendo? (KEEP)** | **¿Por qué quiero seguir haciéndolo?** | **¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?**
 |Rutinas de comunicación y colaboración | Porque han facilitado el trabajo en equipo| Mantener la comunicación del equipo a traves de los canales definidos tales como slack, correo entre otros. |
 **¿Qué debo hacer mejor? (IMPROVE)**| **¿Por qué debo hacer más de esto?** | **¿Qué acciones o compromisos me ayudarían a hacer más de esto?**
