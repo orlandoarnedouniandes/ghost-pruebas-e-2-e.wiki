@@ -53,13 +53,11 @@ Matriz DAKI
 Matriz DAKI
 |**Qué debo dejar de hacer? (DROP)** | **¿Por qué quiero dejar de hacerlo?** |**¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?**
 |-- | -- | -- |
-| No realizar la revisión de las actividades del contenido el día Lunes o Martes  | Aunque el tema laboral y la carga académica son demasiado altas con respecto a los créditos para la materia, y teniendo en cuenta que los días miércoles se realizan las clases, llegar sin una revisión de todo el material dificultad la planeación y el aprovechamiento de la sesión sincrónica |  Los días Lunes chequear toda la información   |
-| Dejar algunas actividades individuales de la semana para la siguiente  |  Ha sido difícil lograr acoplar los temas laborales, familiares con la parte académicas y teniendo en cuenta que para los día miércoles se debería tener todo el material leído, y el desarrollo es una parte que consume bastante tiempo hay ciertas actividades que se pasan a la siguiente semana dificultando la realización de la nueva semana  |  Intentar sacar mas tiempo del que se asigna  |
+| Consolidar las entregas los jueves  | Contribuye con la organizacion del equipo|  Revisar los entregables a mas tardar los martes   |
 |**¿Qué debo empezar hacer? (ADD)**| **¿Por qué debo empezar hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?**
-| Mejorar el planeamiento y distribución de las tareas en la semana  |  Mejorará el desarrollo de cada una de las actividades propuestas para la semana  |  Dar prioridad al día Lunes para la revisión y el planeamiento  |
+| Revisar los entregables a mas tardar los martes  |  Contribuye con la organizacion del equipo  |  Los dias lunes, revisar el material del curso  |
 |**¿Qué debo seguir haciendo? (KEEP)** | **¿Por qué quiero seguir haciéndolo?** | **¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?**
-| El compromiso y responsabilidad con el desarrollo de software | Aunque todas las actividades son importantes, evidencio que el desarrollo es de las actividades primordiales en los objetivos del proyecto  |  Manteniendo la disciplina y dedicación de al menos 3 horas diarias a la materia |
-| La comunicación con el equipo de trabajo  |  Tener una buena comunicación en el grupo de trabajo propende por definir roles y tareas que ayudan al cumplimiento de cada actividad del proyecto y evaluar situaciones adversas que se puedan presentar |  Sentido de pertenencia y apropiación con el proyecto  |
+| Compartir el conocimeinto con el equipo | Ayuda al equipo a crecer  |  Revisar el material con la intencion de compartirlo posteriormente |
 **¿Qué debo hacer mejor? (IMPROVE)**| **¿Por qué debo hacer más de esto?** | **¿Qué acciones o compromisos me ayudarían a hacer más de esto?**
 |  Mejorar la calidad del código fuente |  Para garantizar que el software sea fácil de mantener  |  Realizar revisiones de código regulares para identificar y corregir problemas de calidad. |
 
