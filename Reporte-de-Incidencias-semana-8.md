@@ -5,37 +5,38 @@
 No. |ID Escenario |Funcionalidad|Descripción del Escenario| Issue
 ----|-------------|-------------|-------------------------|------
 1|	EP1-F048|	F048|	Intentar previsualizar el sitio que se esta creando en el portal administrativo|	[ISSUE-001](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/59)
-2|	EP1-F017|	F017|	Intentar previsualizar páginas que se están creando en el portal administrativo|	[ISSUE-002](
-3|	EP1-F008|	F008|	Intentar previsualizar publicaciones que se están creando en el portal administrativo|	ISSUE-003
-4|	EP1-F045|	F045|	Intentar ver listado de etiquetas creadas en el portal administrativo|  ISSUE-004
-5|	EP1-F046|	F046|	Intentar ver listado de publicaciones creadas en el portal administrativo|	ISSUE-005
-6|	EP1-F039|	F039|	Validar contraste de colores en Dashboard usando tema día (Accesibilidad)|	ISSUE-006
-7|	EP2-F039|	F039|	Validar contraste de colores en Dashboard usando tema noche(Accesibilidad)|	ISSUE-007
-8|	EP2-F046|	F046|	Validar contraste de colores en Listar Post usando tema día (Accesibilidad)|	ISSUE-008
-9|	EP3-F046|	F046|	Validar contraste de colores en Listar Post usando tema noche (Accesibilidad)|	ISSUE-009
-10|	EP1-F005|	F005|	Validar contraste de colores en Crear Post usando tema día (Accesibilidad)|	ISSUE-010
-11|	EP2-F005|	F005|	Validar contraste de colores en Crear Post usando tema noche (Accesibilidad)|	ISSUE-011
-12|	EP2-F017|	F017|	Validar contraste de colores en Listar Page usando tema día (Accesibilidad)|	ISSUE-012
-13|	EP3-F017|	F017|	Validar contraste de colores en Listar Page usando tema noche (Accesibilidad)|	ISSUE-013
-14|	EP1-F014|	F014|	Validar contraste de colores en Crear Page usando tema día (Accesibilidad)|	ISSUE-014
-15|	EP2-F014|	F014|	Validar contraste de colores en Crear Page usando tema noche (Accesibilidad)|	ISSUE-015
-16|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-016 
-17|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-017  
-18|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-018
-19|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-019
-20|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-027
-21|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-028
-22|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-029
-23|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-030
-24|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-031
-25|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-032
-26|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-033
-27|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-034
-28|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-035
-29|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	ISSUE-036
-30|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-037
-31|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-038
-32|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			ISSUE-039
+2|	EP1-F017|	F017|	Intentar previsualizar páginas que se están creando en el portal administrativo|	[ISSUE-002](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/61)
+3|	EP1-F008|	F008|	Intentar previsualizar publicaciones que se están creando en el portal administrativo|	[ISSUE-003]
+(https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/63)
+4|	EP1-F045|	F045|	Intentar ver listado de etiquetas creadas en el portal administrativo|  [ISSUE-004](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/65)
+5|	EP1-F046|	F046|	Intentar ver listado de publicaciones creadas en el portal administrativo|	[ISSUE-005](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/67)
+6|	EP1-F039|	F039|	Validar contraste de colores en Dashboard usando tema día (Accesibilidad)|	[ISSUE-006](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/52)
+7|	EP2-F039|	F039|	Validar contraste de colores en Dashboard usando tema noche(Accesibilidad)|	[ISSUE-007](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/54)
+8|	EP2-F046|	F046|	Validar contraste de colores en Listar Post usando tema día (Accesibilidad)|	[ISSUE-008](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/55)
+9|	EP3-F046|	F046|	Validar contraste de colores en Listar Post usando tema noche (Accesibilidad)|	[ISSUE-009](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/56)
+10|	EP1-F005|	F005|	Validar contraste de colores en Crear Post usando tema día (Accesibilidad)|	[ISSUE-010](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/57)
+11|	EP2-F005|	F005|	Validar contraste de colores en Crear Post usando tema noche (Accesibilidad)|	[ISSUE-011](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/60)
+12|	EP2-F017|	F017|	Validar contraste de colores en Listar Page usando tema día (Accesibilidad)|	[ISSUE-012](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/62)
+13|	EP3-F017|	F017|	Validar contraste de colores en Listar Page usando tema noche (Accesibilidad)|	[ISSUE-013](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/64)
+14|	EP1-F014|	F014|	Validar contraste de colores en Crear Page usando tema día (Accesibilidad)|	[ISSUE-014](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/66)
+15|	EP2-F014|	F014|	Validar contraste de colores en Crear Page usando tema noche (Accesibilidad)|	[ISSUE-015](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/68)
+16|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|	[ISSUE-016](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/69)
+17|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-017](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/74)  
+18|	EP3-F039|	F039|	Correr la herramienta Axe contraste de colores en Dashboard para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-018](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/75)
+19|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	[ISSUE-019](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/76)
+20|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-027](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/77)
+21|	EP4-F046|	F046|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-028](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/78)
+22|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	[ISSUE-029](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/82)
+23|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-030](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/83)
+24|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-031](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/84)
+25|	EP3-F005|	F005|	Correr la herramienta Axe contraste de colores en Listar Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-032](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/85)
+26|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|	[ISSUE-033](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/79)
+27|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-034](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/80)
+28|	EP4-F017|	F017|	Correr la herramienta Axe contraste de colores en Listar Page para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-035](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/81)
+29|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|	[ISSUE-036](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/86)
+30|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-037](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/87)
+31|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-038](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/88)
+32|	EP3-F014|	F014|	Correr la herramienta Axe contraste de colores en Crear Post para validar si se presentan Issues que afecten la Accesibilidad en tema día|			[ISSUE-039](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/issues/89)
 
 ## Incidencias identificadas con Pruebas e2e en móviles
 
