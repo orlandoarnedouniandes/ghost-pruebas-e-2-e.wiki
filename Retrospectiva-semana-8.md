@@ -1,7 +1,6 @@
 ## MATRIZ DAKI
 ![image](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/assets/142272460/bee89941-1500-4719-b093-e9a8ce5f4e91)
 
-## ACCIONES FINALES 
 ![image](https://github.com/orlandoarnedouniandes/ghost-pruebas-e-2-e/assets/142272460/34fab581-1b45-40f3-b53f-7b5492ad67ec)
 
 ***
