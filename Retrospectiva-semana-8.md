@@ -28,7 +28,7 @@ Matriz DAKI
 | Mejorar el planeamiento y distribución de las tareas en la semana de forma temprana  |  Mejorará el desarrollo de cada una de las actividades propuestas para la semana sin contratiempos |  Dar prioridad al día Lunes para la revisión y el planeamiento  |
 |**¿Qué debo seguir haciendo? (KEEP)** | **¿Por qué quiero seguir haciéndolo?** | **¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?**
 | El compromiso y responsabilidad con el desarrollo de las actividades y desarrollo de pruebas | Se debe dar prioridades a cada una de las actividades abordadas en la estrategia de pruebas  |  Manteniendo la disciplina y dedicación de al menos 3 horas diarias a la materia |
-| La comunicación con el equipo de trabajo  |  Tener una buena comunicación en el grupo de trabajo propende por definir roles y tareas que ayudan al cumplimiento de cada actividad del proyecto y evaluar situaciones adversas que se puedan presentar |  Sentido de pertenencia y apropiación con el proyecto  |
+| La comunicación con el equipo de trabajo  |  Tener una buena comunicación en el grupo de trabajo propende por definir roles y tareas que ayudan al cumplimiento de cada actividad de la estrategia de pruebas y ayuda a evaluar situaciones adversas que se puedan presentar |  Sentido de pertenencia y apropiación con el proyecto  |
 **¿Qué debo hacer mejor? (IMPROVE)**| **¿Por qué debo hacer más de esto?** | **¿Qué acciones o compromisos me ayudarían a hacer más de esto?**
 |  Mejorar la calidad del código fuente |  Para garantizar que el software sea fácil de mantener  |  Realizar revisiones de código regulares para identificar y corregir problemas de calidad. |
 
