@@ -39,15 +39,14 @@ Matriz DAKI
 Matriz DAKI
 |**Qué debo dejar de hacer? (DROP)** | **¿Por qué quiero dejar de hacerlo?** |**¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?**
 |-- | -- | -- |
-| No realizar la revisión de las actividades del contenido el día Lunes o Martes  | Aunque el tema laboral y la carga académica son demasiado altas con respecto a los créditos para la materia, y teniendo en cuenta que los días miércoles se realizan las clases, llegar sin una revisión de todo el material dificultad la planeación y el aprovechamiento de la sesión sincrónica |  Los días Lunes chequear toda la información   |
-| Dejar algunas actividades individuales de la semana para la siguiente  |  Ha sido difícil lograr acoplar los temas laborales, familiares con la parte académicas y teniendo en cuenta que para los día miércoles se debería tener todo el material leído, y el desarrollo es una parte que consume bastante tiempo hay ciertas actividades que se pasan a la siguiente semana dificultando la realización de la nueva semana  |  Intentar sacar mas tiempo del que se asigna  |
+| No revisar el contenido el día lunes  | Porque dificulta el reunirnos el día martes para coordinar el trabajo de la semana |  Chequear la información antes de la reunión del grupo en martes  |
 |**¿Qué debo empezar hacer? (ADD)**| **¿Por qué debo empezar hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?**
-| Mejorar el planeamiento y distribución de las tareas en la semana  |  Mejorará el desarrollo de cada una de las actividades propuestas para la semana  |  Dar prioridad al día Lunes para la revisión y el planeamiento  |
+| Hacer una lista de actividades de la semana para tener claro la totalidad del trabajo  |  Ayudaría a priorizar la forma de abordar la semana  | Revisar rápidamente la totalidad del contenido con el fin de planear la semana  |
 |**¿Qué debo seguir haciendo? (KEEP)** | **¿Por qué quiero seguir haciéndolo?** | **¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?**
-| El compromiso y responsabilidad con el desarrollo de software | Aunque todas las actividades son importantes, evidencio que el desarrollo es de las actividades primordiales en los objetivos del proyecto  |  Manteniendo la disciplina y dedicación de al menos 3 horas diarias a la materia |
-| La comunicación con el equipo de trabajo  |  Tener una buena comunicación en el grupo de trabajo propende por definir roles y tareas que ayudan al cumplimiento de cada actividad del proyecto y evaluar situaciones adversas que se puedan presentar |  Sentido de pertenencia y apropiación con el proyecto  |
+| Seguir trabajando arduamente todas las noches sin falta | Porque esto permite tener las entregas listas para el FDS y en ocasiones descansar un poco  |  Evitar compromisos en la noche que imposibiliten el trabajar ese día |
+| Mantener el buen ánimo con el equipo |  Facilita el trabajo |  Sentido de pertenencia y apropiación con el proyecto  |
 **¿Qué debo hacer mejor? (IMPROVE)**| **¿Por qué debo hacer más de esto?** | **¿Qué acciones o compromisos me ayudarían a hacer más de esto?**
-|  Mejorar la calidad del código fuente |  Para garantizar que el software sea fácil de mantener  |  Realizar revisiones de código regulares para identificar y corregir problemas de calidad. |
+| Prestar atención a las entregas, para evitar cometer errores |  Porque de lo contrario se ve perjudicada la nota  |  Realizar la entrega en un momento de total concentración y realizar un paso a paso antes de la entrega a manera de check list |
 
 
 ## Respuestas Orlando Arnedo
