@@ -7,6 +7,7 @@
 ## Respuestas Karen Tarazona
 
 Matriz DAKI
+|**Qué debo dejar de hacer? (DROP)** | **¿Por qué quiero dejar de hacerlo?** |**¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?**
 |-- | -- | -- |
 |Llegar a las clases sin la información de la semana leida   | Porque si leo la documentación de la semana con anticipación a la clase voy a estar mejor preparada para las actividades en equipo, asi mismo tendre más dudas para resolver en clase  | Antes de cada clase leer y profundizar el material de la semana   |
 |**¿Qué debo empezar hacer? (ADD)**| **¿Por qué debo empezar hacer esto?** | **¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?**
